@@ -1,0 +1,37 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="SanitizeData.js" />
+	<help file="SanitizeData.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Sanitize Data">
+		<row id="row_vDCOCOR1R1">
+			<varselector id="san_selector" />
+			<column id="clm_vDCOCOR1R1">
+				<varslot id="san_df" label="Dataframe to clean" source="san_selector" classes="data.frame" required="true" />
+				<frame label="Cleaning Options" id="frm_ClnngOpt">
+					<checkbox id="san_rem_rows" label="Remove empty rows (remove_empty)" value="1" />
+					<checkbox id="san_rem_cols" label="Remove empty columns (remove_empty)" value="1" />
+					<checkbox id="san_rem_const" label="Remove constant columns (remove_constant)" value="1" />
+					<checkbox id="san_const_na" label="Ignore NA in constant check (na.rm=TRUE)" value="1" />
+				</frame>
+				<saveobject label="Save cleaned data as" checkable="true" checked="true" initial="clean_data" id="san_save_obj" />
+				<preview label="Preview" id="prv_Preview" mode="data" />
+			</column>
+		</row>
+	</dialog>
+</document>

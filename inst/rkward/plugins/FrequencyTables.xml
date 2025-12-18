@@ -1,0 +1,42 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="FrequencyTables.js" />
+	<help file="FrequencyTables.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Frequency Tables (tabyl)">
+		<row id="row_v1RVR2CVO3">
+			<varselector id="tab_selector" />
+			<column id="clm_v1RVR2CVO3">
+				<varslot id="tab_var1" label="Row Variable (Required)" source="tab_selector" required="true" />
+				<varslot id="tab_var2" label="Column Variable (Optional)" source="tab_selector" />
+				<varslot id="tab_var3" label="Split List Variable (Optional)" source="tab_selector" />
+				<frame label="Adornments" id="frm_Adrnmnts">
+					<column id="clm_cST1SP1FP5">
+						<checkbox id="adorn_totals" label="Show Totals" value="1" />
+						<checkbox id="adorn_percentages" label="Show Percentages" value="1" />
+						<checkbox id="adorn_pct_fmt" label="Format Percentages (e.g., 50.0%)" value="1" />
+						<checkbox id="adorn_ns" label="Show Counts (in parentheses)" value="1" />
+						<checkbox id="show_na" label="Show Missing Values" value="1" checked="true" />
+					</column>
+				</frame>
+				<saveobject label="Save table object as" checkable="true" checked="true" initial="my_tabyl" id="tab_save_obj" />
+				<preview label="Preview" id="prv_Preview" mode="data" />
+			</column>
+		</row>
+	</dialog>
+</document>

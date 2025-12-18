@@ -1,0 +1,137 @@
+<!DOCTYPE
+	rkpluginmap
+>
+<document
+	base_prefix=""
+	namespace="SanitizeData"
+	id="SanitizeData_rkward"
+	po_id="SanitizeData_rkward"
+	priority="medium"
+>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<about
+		name="rk.janitor"
+		shortinfo="An RKWard plugin package for data cleaning and validation using the 'janitor' and 'dplyr' libraries."
+		longinfo="An RKWard plugin package for data cleaning and validation using the 'janitor' and 'dplyr' libraries."
+		version="0.0.1"
+		releasedate="2025-12-17"
+		url="https://github.com/AlfCano/rk.janitor"
+		license="GPL (&gt;= 3)"
+	>
+		<author
+			given="Alfonso"
+			family="Cano"
+			email="alfonso.cano@correo.buap.mx"
+			role="aut, cre"
+		/>
+	</about>
+	<require
+		map="rkward::menu"
+	/>
+	<require
+		map="rkward::embedded"
+	/>
+	<components>
+		<component
+			id="cmp_SanitizeDataManageDuplcts"
+			label="Manage Duplicates"
+			type="standard"
+			file="plugins/ManageDuplicates.xml"
+		>
+		</component>
+		<component
+			id="cmp_SanitizeDataFrequencyTbls"
+			label="Frequency Tables"
+			type="standard"
+			file="plugins/FrequencyTables.xml"
+		>
+		</component>
+		<component
+			id="cmp_SanitizeDataInspectCases"
+			label="Inspect Cases"
+			type="standard"
+			file="plugins/InspectCases.xml"
+		>
+		</component>
+		<component
+			id="cmp_SanitizeDataSanitizeData"
+			label="Sanitize Data"
+			type="standard"
+			file="plugins/SanitizeData.xml"
+		>
+		</component>
+	</components>
+	<hierarchy>
+		<menu
+			id="data"
+			label="Data"
+		>
+			<menu
+				id="DataCleaningjanitor"
+				label="Data Cleaning (janitor)"
+			>
+				<entry
+					component="cmp_SanitizeDataManageDuplcts"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="data"
+			label="Data"
+		>
+			<menu
+				id="DataCleaningjanitor"
+				label="Data Cleaning (janitor)"
+			>
+				<entry
+					component="cmp_SanitizeDataFrequencyTbls"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="data"
+			label="Data"
+		>
+			<menu
+				id="DataCleaningjanitor"
+				label="Data Cleaning (janitor)"
+			>
+				<entry
+					component="cmp_SanitizeDataInspectCases"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="data"
+			label="Data"
+		>
+			<menu
+				id="DataCleaningjanitor"
+				label="Data Cleaning (janitor)"
+			>
+				<entry
+					component="cmp_SanitizeDataSanitizeData"
+				/>
+			</menu>
+		</menu>
+	</hierarchy>
+	<!--
+		<context
+			id="x11"
+		>
+		</context>
+	-->
+	<!--
+		<context
+			id="import"
+		>
+		</context>
+	-->
+</document>

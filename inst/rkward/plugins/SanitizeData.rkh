@@ -1,0 +1,45 @@
+<!DOCTYPE rkhelp >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<title>
+		Sanitize Data
+	</title>
+	<summary>
+	</summary>
+	<usage>
+	</usage>
+	<!--
+		<section id="sct_EDITORDE" title="EDIT OR DELETE ME">
+			EDIT OR DELETE ME
+		</section>
+	-->
+	<settings>
+		<setting id="san_df">
+		</setting>
+		<caption id="frm_ClnngOpt" />
+		<setting id="san_rem_rows">
+		</setting>
+		<setting id="san_rem_cols">
+		</setting>
+		<setting id="san_rem_const">
+		</setting>
+		<setting id="san_const_na">
+		</setting>
+		<setting id="san_save_obj">
+		</setting>
+	</settings>
+	<!--
+		<related>
+			<ul>
+				<li>
+					<link href="rkward://rhelp/..." />
+				</li>
+			</ul>
+		</related>
+	-->
+	<technical>
+	</technical>
+</document>

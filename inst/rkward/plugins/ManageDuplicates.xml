@@ -1,0 +1,36 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="ManageDuplicates.js" />
+	<help file="ManageDuplicates.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Manage Duplicates">
+		<row id="row_vDRAFDRDVS">
+			<varselector id="dup_selector" />
+			<column id="clm_vDRAFDRDVS">
+				<varslot id="dup_df" label="Dataframe (Required)" source="dup_selector" classes="data.frame" required="true" />
+				<radio id="dup_mode" label="Action">
+					<option label="Find Duplicates (get_dupes)" value="find" checked="true" />
+					<option label="Remove Duplicates (distinct)" value="remove" />
+				</radio>
+				<varslot id="dup_vars" label="Variables to check (Select none to check all)" source="dup_selector" multi="true" />
+				<saveobject label="Save result as" checkable="true" checked="true" initial="dupe_result" id="dup_save_obj" />
+				<preview label="Preview" id="prv_Preview" mode="data" />
+			</column>
+		</row>
+	</dialog>
+</document>

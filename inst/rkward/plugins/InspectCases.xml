@@ -1,0 +1,36 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="InspectCases.js" />
+	<help file="InspectCases.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Inspect Cases">
+		<row id="row_vDMHFNTLNR">
+			<varselector id="insp_selector" />
+			<column id="clm_vDMHFNTLNR">
+				<varslot id="insp_df" label="Dataframe" source="insp_selector" classes="data.frame" required="true" />
+				<radio id="insp_mode" label="Method">
+					<option label="Head (First N rows)" value="head" checked="true" />
+					<option label="Tail (Last N rows)" value="tail" />
+					<option label="Random Sample (N rows)" value="sample" />
+				</radio>
+				<spinbox label="Number of cases (n)" id="insp_n" initial="10" min="1" max="1000" />
+				<preview label="Preview" id="prv_Preview" mode="data" />
+			</column>
+		</row>
+	</dialog>
+</document>
