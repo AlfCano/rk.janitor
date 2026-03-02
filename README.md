@@ -1,8 +1,10 @@
 # rk.janitor: Data Cleaning Tools for RKWard
 
-![Version](https://img.shields.io/badge/Version-0.0.1-blue.svg)
+![Version](https://img.shields.io/badge/Version-0.0.2-blue.svg)
 ![License](https://img.shields.io/badge/License-GPL--3-green.svg)
 ![R Version](https://img.shields.io/badge/R-%3E%3D%203.0.0-lightgrey.svg)
+[![R Linter](https://github.com/AlfCano/rk.janitor/actions/workflows/lintr.yml/badge.svg)](https://github.com/AlfCano/rk.janitor/actions/workflows/lintr.yml)
+![AI Gemini](https://img.shields.io/badge/AI-Gemini-4285F4?logo=googlegemini&logoColor=white)
 
 This package provides a suite of RKWard plugins that create a graphical user interface for the **[janitor](https://github.com/sfirke/janitor)** R package. It implements a "Inspect -> Clean -> Validate" workflow, allowing users to sanitize dataframes, manage duplicates, and create publication-ready frequency tables without writing code.
 
@@ -25,6 +27,16 @@ This package installs a new submenu in RKWard: **Data > Data Cleaning (janitor)*
 *   **Inspect Cases:** Quick diagnostics for large datasets.
     *   `head()` / `tail()`: View the first or last N rows.
     *   `slice_sample()`: View a random set of N rows to sanity-check data quality.
+
+## 🌍 Internationalization
+
+As of version 0.0.2, the interface is fully localized to match your RKWard language settings:
+
+*   🇺🇸 **English** (Default)
+*   🇪🇸 **Spanish** (`es`)
+*   🇫🇷 **French** (`fr`)
+*   🇩🇪 **German** (`de`)
+*   🇧🇷 **Portuguese** (Brazil) (`pt_BR`)
 
 ## Requirements
 
@@ -99,6 +111,6 @@ data("penguins") # or library(palmerpenguins)
 
 ## Author
 
-Alfonso Cano Robles (alfonso.cano@correo.buap.mx)
+**Alfonso Cano Robles** (alfonso.cano@correo.buap.mx)
 
 Assisted by Gemini, a large language model from Google.

@@ -20,8 +20,8 @@
 		name="rk.janitor"
 		shortinfo="An RKWard plugin package for data cleaning and validation using the 'janitor' and 'dplyr' libraries."
 		longinfo="An RKWard plugin package for data cleaning and validation using the 'janitor' and 'dplyr' libraries."
-		version="0.0.1"
-		releasedate="2025-12-17"
+		version="0.0.2"
+		releasedate="2026-03-02"
 		url="https://github.com/AlfCano/rk.janitor"
 		license="GPL (&gt;= 3)"
 	>

@@ -15,7 +15,7 @@ local({
     ),
     about = list(
       desc = "An RKWard plugin package for data cleaning and validation using the 'janitor' and 'dplyr' libraries.",
-      version = "0.0.1", # FROZEN
+      version = "0.0.2",
       url = "https://github.com/AlfCano/rk.janitor",
       license = "GPL (>= 3)"
     )
@@ -450,7 +450,7 @@ local({
     show = FALSE
   )
 
-  cat("\nPlugin package 'rk.janitor' (v0.0.1) generated successfully.\n")
+  cat("\nPlugin package 'rk.janitor' (v0.0.2) generated successfully.\n")
   cat("  1. rk.updatePluginMessages(path=\".\")\n")
   cat("  2. devtools::install(\".\")\n")
 })

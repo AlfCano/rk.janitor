@@ -1,0 +1,143 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rk.janitor 0.0.2\n"
+"Report-Msgid-Bugs-To: alfonso.cano@correo.buap.mx\n"
+"POT-Creation-Date: 2026-03-02 13:19-0600\n"
+"PO-Revision-Date: 2026-03-02 13:19-0600\n"
+"Last-Translator: Alfonso Cano <alfonso.cano@correo.buap.mx>\n"
+"Language-Team: Portuguese (Brazil) <rkward-devel@kde.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# --- Hierarchy & Plugin Names ---
+
+msgid "Data Cleaning (janitor)"
+msgstr "Limpeza de Dados (janitor)"
+
+msgid "Sanitize Data"
+msgstr "Sanear Dados"
+
+msgid "Manage Duplicates"
+msgstr "Gerenciar Duplicatas"
+
+msgid "Frequency Tables"
+msgstr "Tabelas de Frequência"
+
+msgid "Inspect Cases"
+msgstr "Inspecionar Casos"
+
+# --- Component: Sanitize Data ---
+
+msgid "Dataframe to clean"
+msgstr "Dataframe para limpar"
+
+msgid "Cleaning Options"
+msgstr "Opções de Limpeza"
+
+msgid "Remove empty rows (remove_empty)"
+msgstr "Remover linhas vazias (remove_empty)"
+
+msgid "Remove empty columns (remove_empty)"
+msgstr "Remover colunas vazias (remove_empty)"
+
+msgid "Remove constant columns (remove_constant)"
+msgstr "Remover colunas constantes (remove_constant)"
+
+msgid "Ignore NA in constant check (na.rm=TRUE)"
+msgstr "Ignorar NA na verificação constante (na.rm=TRUE)"
+
+msgid "Save cleaned data as"
+msgstr "Salvar dados limpos como"
+
+msgid "Data Sanitized: "
+msgstr "Dados Saneados: "
+
+# --- Component: Manage Duplicates ---
+
+msgid "Dataframe (Required)"
+msgstr "Dataframe (Obrigatório)"
+
+msgid "Action"
+msgstr "Ação"
+
+msgid "Find Duplicates (get_dupes)"
+msgstr "Encontrar Duplicatas (get_dupes)"
+
+msgid "Remove Duplicates (distinct)"
+msgstr "Remover Duplicatas (distinct)"
+
+msgid "Variables to check (Select none to check all)"
+msgstr "Variáveis a verificar (Nenhuma para verificar tudo)"
+
+msgid "Save result as"
+msgstr "Salvar resultado como"
+
+msgid "Duplicates Found (saved as "
+msgstr "Duplicatas Encontradas (salvo como "
+
+msgid "Duplicates Removed (saved as "
+msgstr "Duplicatas Removidas (salvo como "
+
+# --- Component: Frequency Tables ---
+
+msgid "Frequency Tables (tabyl)"
+msgstr "Tabelas de Frequência (tabyl)"
+
+msgid "Row Variable (Required)"
+msgstr "Variável de Linha (Obrigatória)"
+
+msgid "Column Variable (Optional)"
+msgstr "Variável de Coluna (Opcional)"
+
+msgid "Split List Variable (Optional)"
+msgstr "Variável de Lista Dividida (Opcional)"
+
+msgid "Adornments"
+msgstr "Adornos (Decorações)"
+
+msgid "Show Totals"
+msgstr "Mostrar Totais"
+
+msgid "Show Percentages"
+msgstr "Mostrar Porcentagens"
+
+msgid "Format Percentages (e.g., 50.0%)"
+msgstr "Formatar Porcentagens (ex: 50.0%)"
+
+msgid "Show Counts (in parentheses)"
+msgstr "Mostrar Contagens (entre parênteses)"
+
+msgid "Show Missing Values"
+msgstr "Mostrar Valores Ausentes"
+
+msgid "Save table object as"
+msgstr "Salvar objeto tabela como"
+
+msgid "Frequency Table (tabyl)"
+msgstr "Tabela de Frequência (tabyl)"
+
+# --- Component: Inspect Cases ---
+
+msgid "Dataframe"
+msgstr "Dataframe"
+
+msgid "Method"
+msgstr "Método"
+
+msgid "Head (First N rows)"
+msgstr "Cabeça (Primeiras N linhas)"
+
+msgid "Tail (Last N rows)"
+msgstr "Cauda (Últimas N linhas)"
+
+msgid "Random Sample (N rows)"
+msgstr "Amostra Aleatória (N linhas)"
+
+msgid "Number of cases (n)"
+msgstr "Número de casos (n)"
+
+msgid "Case Inspection"
+msgstr "Inspeção de Casos"
